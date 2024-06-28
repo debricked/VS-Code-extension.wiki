@@ -6,7 +6,6 @@
 - [Contributing](./Contributing)
 - [FAQ](./FAQ)
 - [Changelog](./Changelog)
-- [Footer](./Footer)
 
 ### Resources
 - [GitHub Repository](https://github.com/debricked/VS-Code-extension)
