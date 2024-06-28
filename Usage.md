@@ -1,5 +1,3 @@
-# Usage
-
 ## Running the Extension
 To run the extension within VS Code, follow these steps:
 1. Open the project in VS Code.
