@@ -1,5 +1,3 @@
-# Contributing
-
 We welcome contributions to the debricked VS Code extension project! To contribute, follow these steps:
 
 ## Fork the Repository
