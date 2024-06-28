@@ -27,7 +27,3 @@ We would also like to extend a special thank you to the following individuals an
 *If you have contributed and do not see your name listed here, please [let us know](https://github.com/debricked/VS-Code-extension/issues) so we can update this page.*
 
 *Thank you to everyone involved!*
-
----
-
-*© 2024 debricked. All rights reserved.*
