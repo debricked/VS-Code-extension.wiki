@@ -1,7 +1,3 @@
----
-
-## Footer
-
 Thank you for visiting the debricked VS Code extension Wiki. We strive to make this project a valuable tool for developers and appreciate your interest and contributions. Here are a few final notes:
 
 ### Stay Connected
