@@ -8,7 +8,7 @@ Thank you for visiting the debricked VS Code extension Wiki. We strive to make t
 ### Support
 If you need help or have any questions, feel free to reach out:
 - **Email:** [support@debricked.com](mailto:support@debricked.com)
-- **Community:** Join the discussion on our [community forum](https://community.debricked.com).
+- **Community:** Join the discussion on our [community forum](https://portal.debricked.com/community).
 
 ### Acknowledgments
 We would like to thank all the contributors who have helped make this project possible. Your dedication and hard work are greatly appreciated.
