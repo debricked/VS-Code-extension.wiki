@@ -1,7 +1,7 @@
 ### Navigation
 - [Home](./Home)
 - [Getting Started](./Getting-Started)
-- [Installation](./Installation)
+- [Installation](./Installation-Guide)
 - [Usage](./Usage)
 - [Configuration](./Configuration)
 - [Contributing](./Contributing)
