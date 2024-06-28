@@ -67,7 +67,7 @@ After installing the Debricked VS Code Extension, you can start using it to enha
 2. Configure the extension settings according to your project requirements.
 3. Explore the features and tools provided by the extension.
 
-For detailed usage instructions and configuration options, refer to the [Usage Guide](#usage).
+For detailed usage instructions and configuration options, refer to the [Usage Guide](https://github.com/debricked/VS-Code-extension/wiki/Usage).
 
 ## Troubleshooting
 
