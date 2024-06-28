@@ -8,7 +8,7 @@ To run the extension within VS Code, follow these steps:
 ## Features
 - **Linting:** Automatically checks your code for issues.
 - **Testing:** Run your tests with `npm run test`.
-- **Coverage Reports:** View code coverage with `npm run coverage`.
+- **Coverage Reports:** View code coverage with `npm run test`.
 
 ## Commands
 - `npm run lint` - Lint your code.
