@@ -3,7 +3,6 @@
 - [Getting Started](./Getting-Started)
 - [Installation](./Installation-Guide)
 - [Usage](./Usage)
-- [Configuration](./Configuration)
 - [Contributing](./Contributing)
 - [FAQ](./FAQ)
 - [Changelog](./Changelog)
