@@ -6,6 +6,7 @@ This Wiki contains all the documentation you need to understand, use, and contri
 - [Introduction](./Introduction)
 - [Getting Started](./Getting-Started)
 - [Installation Guide](./Installation-Guide)
+- [Sentry Wizard Installation](./Sentry-Wizard-Installation)
 - [Usage](./Usage)
 - [Contributing](./Contributing)
 - [CI/CD Pipeline](./CI-CD-Pipeline)
